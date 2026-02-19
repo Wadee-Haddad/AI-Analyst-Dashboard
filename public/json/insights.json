@@ -1,0 +1,59 @@
+[
+  {
+    "id": "uuid-1234",
+    "meta": {
+      "generated_at": "2024-02-14T10:00:00Z",
+      "model_version": "v2.1",
+      "confidence_score": 0.89
+    },
+    "payload": {
+      "type": "text_summary",
+      "content": "Sales increased by 15% due to new marketing channels.",
+      "sources": ["campaign_report.pdf", "q3_financials.xlsx"]
+    },
+    "status": "completed"
+  },
+  {
+    "id": "uuid-5678",
+    "meta": {
+      "generated_at": "2024-02-14T09:55:00Z",
+      "model_version": "v2.1",
+      "confidence_score": 0.45
+    },
+    "payload": {
+      "type": "alert",
+      "severity": "high",
+      "content": "Anomaly detected in server logs.",
+      "sources": ["system_logs.csv"]
+    },
+    "status": "processing"
+  },
+  {
+    "id": "uuid-9012",
+    "meta": {
+      "generated_at": "2024-02-14T09:45:00Z",
+      "model_version": "v2.1",
+      "confidence_score": 0.93
+    },
+    "payload": {
+      "type": "text_summary",
+      "content": "Customer retention improved by 8.3% following the Q4 onboarding redesign. Cohorts from Jan–Feb show 1.4× longer session durations compared to prior quarter baselines.",
+      "sources": ["retention_dashboard.sql", "ux_report.pdf"]
+    },
+    "status": "completed"
+  },
+  {
+    "id": "uuid-3456",
+    "meta": {
+      "generated_at": "2024-02-14T09:30:00Z",
+      "model_version": "v2.0",
+      "confidence_score": 0.62
+    },
+    "payload": {
+      "type": "text_summary",
+      "content": "Possible correlation between support ticket volume and deploy frequency detected. Further validation required before drawing conclusions.",
+      "sources": ["zendesk_export.csv", "deploy_log.sql"]
+    },
+    "status": "completed"
+  }
+]

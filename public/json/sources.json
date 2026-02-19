@@ -1,0 +1,9 @@
+[
+  { "id": "src-001", "name": "campaign_report.pdf",     "type": "pdf",  "connected": true  },
+  { "id": "src-002", "name": "q3_financials.xlsx",      "type": "xlsx", "connected": true  },
+  { "id": "src-003", "name": "system_logs.csv",         "type": "csv",  "connected": true  },
+  { "id": "src-004", "name": "retention_dashboard.sql", "type": "sql",  "connected": true  },
+  { "id": "src-005", "name": "ux_report.pdf",           "type": "pdf",  "connected": true  },
+  { "id": "src-006", "name": "zendesk_export.csv",      "type": "csv",  "connected": true  },
+  { "id": "src-007", "name": "deploy_log.sql",          "type": "sql",  "connected": true  }
+]
