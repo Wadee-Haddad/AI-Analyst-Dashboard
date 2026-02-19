@@ -9,16 +9,6 @@ cd ai-analyst-dashboard
 npm start
 ```
 
-Or with Vite (recommended):
-
-```bash
-npm create vite@latest ai-analyst-dashboard -- --template react
-cd ai-analyst-dashboard
-npm install
-# Replace src/App.jsx with the provided file
-npm run dev
-```
-
 ---
 
 ## Architecture Overview
