@@ -5,7 +5,6 @@
 ```bash
 npx create-react-app ai-analyst-dashboard
 cd ai-analyst-dashboard
-# Replace src/App.js with the provided dashboard.jsx content
 npm start
 ```
 
